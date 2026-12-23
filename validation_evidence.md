@@ -11,12 +11,23 @@ Review of all 24 records.
 Check of required fields.
 Check of event ID uniqueness.
 Additional screenshots and test outputs will be added when available.
-4. Current Limitations
-The supplied validation template was empty.
-The supplied data dictionary was empty.
-Official validation constraints were not provided.
-Asset ownership information was not supplied.
-5. Conclusion
-An initial review of the 24 dataset records was completed. All records contain six non-empty fields, and no duplicate event IDs were identified.
-The normal-input check passed based on manual inspection. Missing-input and constraint-violation tests remain pending.
-Further testing and supporting evidence are required before Task 1 can be considered complete.
+4. Asset Activity Summary
+
+Asset ID| Number of Records
+LAB-01| 8
+LAB-02| 10
+LAB-03| 6
+Total| 24
+
+5. Data Quality Observations
+
+- All 24 records contain an asset identifier.
+- Three unique asset identifiers were identified.
+- No asset-owner information was supplied.
+- No duplicate event IDs were identified.
+
+6. Conclusion
+
+The inventory identified three fictional lab assets: LAB-01, LAB-02, and LAB-03.
+
+A total of 24 records were reviewed. Ownership information was not available in the supplied dataset.
