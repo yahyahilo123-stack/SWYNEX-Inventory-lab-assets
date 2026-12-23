@@ -1,7 +1,7 @@
 field_name,description,example,notes
-event_id,Identifier for a practice dataset event,EVENT-0001,Preserve as text
-asset,Identifier of the fictional lab asset,LAB-02,Asset identifier
-service,Service associated with the event,Installation,Example from supplied transcription
-severity,Severity classification of the event,low,Example from supplied transcription
-event_type,Category of the recorded event,login,Example from supplied transcription
-decision,Recorded decision associated with the event,allow,Example from supplied transcription
+event_id,Unique identifier for a dataset event,EVENT-0001,Preserve as text
+asset,Identifier of the fictional lab asset,LAB-02,Three asset identifiers observed
+service,Service associated with the event,Installation,Observed values include Installation Consultation and Repair
+severity,Severity classification of the event,low,Observed values include low medium and high
+event_type,Category of the recorded event,access_denied,Observed values include access_denied configuration_change and login
+decision,Recorded decision associated with the event,allow,Observed values include allow deny and review
