@@ -1,4 +1,4 @@
 test_id,test_case,expected,observed,pass_fail,evidence
-T01,Normal input,Valid records should contain all required fields,Not tested,Pending,Pending
-T02,Missing or empty input,Missing required fields should be identified,Not tested,Pending,Pending
-T03,Constraint violation,Values outside the accepted constraints should be identified,Not tested,Pending,Pending
+T01,Normal input,Valid records should contain all six required fields,All 24 records contain six non-empty fields and unique event IDs,Pass,Manual review of practice-data.csv
+T02,Missing or empty input,Missing required fields should be identified,No missing fields found in the supplied dataset; deliberate missing-field test not performed,Not tested,Practice-data.csv manual review
+T03,Constraint violation,Values outside accepted constraints should be identified,All observed values are consistent with the categories present in the dataset; official constraints were not supplied,Not tested,Practice-data.csv and provisional field definitions
