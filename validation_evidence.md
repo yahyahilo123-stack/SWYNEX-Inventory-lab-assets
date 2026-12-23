@@ -1,38 +1,4 @@
-Validation Evidence
-
-1. Purpose
-
-This document records the validation approach for the SWYNEX Technologies practice dataset.
-
-The objective is to identify missing information, incomplete records, and invalid values without changing the original dataset.
-
-2. Validation Test Cases
-
-Test ID| Test Case| Expected Result| Actual Result| Status
-T01| Normal input| Valid records should be processed correctly.| Not tested| Pending
-T02| Missing or empty input| Missing values should be identified.| Not tested| Pending
-T03| Invalid input| Invalid values should be identified.| Not tested| Pending
-
-3. Evidence
-
-Evidence will be collected when each test is performed.
-
-Evidence may include:
-
-- Screenshots of the validation process.
-- Relevant dataset records.
-- Validation output.
-- Documented observations.
-
-No test is marked as passed or failed until it has been performed.
-
-4. Current Limitations
-
-- The supplied validation template was empty.
-- The supplied data dictionary was empty.
-- Some dataset entries require verification.
-- Asset ownership information was not supplied.
-
-5. Conclusion
-
-Three validation test cases have been prepared. Actual results and supporting evidence will be added after testing the dataset.
+test_id,test_case,input_or_record,expected_result,observed_result,status,evidence_reference
+T01,Normal input,24 records in practice-data.csv,Each record should contain six required fields,All 24 records contain six non-empty fields and unique event IDs,Pass,Manual dataset review
+T02,Missing input,Missing required field test case,Missing fields should be identified,No missing fields in supplied dataset; deliberate missing-field test not performed,Not tested,Practice-data.csv
+T03,Constraint violation,Values in asset service severity event_type and decision,Values outside accepted constraints should be identified,Observed values are consistent with categories present; official constraints unavailable,Not tested,Practice-data.csv
