@@ -28,12 +28,13 @@ The goal is to develop practical skills in asset inventory, data quality review,
 
 3. Project Files
 
-- "practice-data.csv" – Original practice dataset.
-- "data-dictionary.csv" – Dataset field descriptions.
-- "validation-template.csv" – Validation test template.
-- "asset_inventory.md" – Asset inventory documentation.
+- "practice-data.csv" – Original practice dataset containing 24 records.
+- "data-dictionary.csv" – Provisional descriptions of dataset fields.
+- "validation-template.csv" – Validation test cases and results.
+- "validation-evidence.csv" – CSV record of validation observations.
+- "asset_inventory.md" – Inventory of identified fictional lab assets.
 - "assumptions_and_decisions.md" – Project assumptions and decisions.
-- "validation_evidence.md" – Validation results and evidence.
+- "validation_evidence.md" – Detailed validation report.
 
 4. Scope and Authorization
 
