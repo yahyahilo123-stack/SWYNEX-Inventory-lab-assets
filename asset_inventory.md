@@ -22,8 +22,8 @@ The original dataset does not contain an asset-owner field. Therefore, ownership
 4. Asset Activity Summary
 
 Asset ID| Number of Records
-LAB-01| 9
-LAB-02| 9
+LAB-01| 8
+LAB-02| 10
 LAB-03| 6
 Total| 24
 
@@ -39,7 +39,3 @@ Total| 24
 The initial asset inventory identified three fictional lab assets: LAB-01, LAB-02, and LAB-03.
 
 The inventory is based on the supplied practice dataset. Asset ownership details were unavailable and have not been invented.
-
-5. Conclusion
-
-Five distinct asset identifiers were identified in the available transcription. Their accuracy and ownership information must be verified before final submission.
