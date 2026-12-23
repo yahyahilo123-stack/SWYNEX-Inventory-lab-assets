@@ -1,4 +1,4 @@
 test_id,test_case,expected,observed,pass_fail,evidence
-T01,Normal input,Valid records should be processed,Not tested,Not tested,Pending
-T02,Missing or empty input,Missing values should be identified,Not tested,Not tested,Pending
-T03,Invalid input,Invalid values should be identified,Not tested,Not tested,Pending
+T01,Normal input,Valid records should contain all required fields,Not tested,Pending,Pending
+T02,Missing or empty input,Missing required fields should be identified,Not tested,Pending,Pending
+T03,Constraint violation,Values outside the accepted constraints should be identified,Not tested,Pending,Pending
